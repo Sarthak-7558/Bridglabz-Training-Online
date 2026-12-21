@@ -7,6 +7,8 @@ class Practice{
         int n=units.length;
         int total=0;
 
+        //git 
+
         for(int i=0; i<n; i++){
             total=total+units[i];
         }
