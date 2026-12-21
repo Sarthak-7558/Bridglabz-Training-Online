@@ -103,7 +103,6 @@ class Practice{
         int missing=SeqSum-Sum;
         System.out.println("Missing:"+missing);
 
-
     }
 
 
