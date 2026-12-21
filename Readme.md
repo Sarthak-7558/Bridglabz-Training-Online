@@ -1,1 +1,1 @@
-Online Training Bridglabz
+Online Training Bridglabz Capgemini
